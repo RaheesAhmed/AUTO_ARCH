@@ -1,0 +1,8 @@
+{
+  "name": "AutoArch: Autonomous AI Researcher",
+  "description": "An autonomous multi-agent system that iteratively designs, trains, and analyzes neural network architectures to discover new AI principles.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
