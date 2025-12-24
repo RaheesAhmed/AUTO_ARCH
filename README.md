@@ -62,8 +62,8 @@ The system operates on a continuous feedback loop governed by the `App.tsx` orch
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/raheesahmed/autoarch.git
-    cd autoarch
+    git clone https://github.com/RaheesAhmed/AUTO_ARCH.git
+    cd AUTO_ARCH
     ```
 
 2.  **Install dependencies**:
